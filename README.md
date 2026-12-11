@@ -573,6 +573,8 @@ Through this project, the following concepts were implemented:
 - Pickle model serialization
 - Flask web application development
 - Machine Learning model integration
+## Deployment Link
+ https://classification-using-wine-qualitydataset-i06g.onrender.com
 
 ##  Author
 
