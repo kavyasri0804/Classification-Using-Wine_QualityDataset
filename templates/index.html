@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Quality Prediction</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #3b0a26, #8e2348);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 850px;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #751b3d;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        input {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        input:focus {
+            border-color: #8e2348;
+            box-shadow: 0 0 5px rgba(142,35,72,0.3);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            background: #8e2348;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #5c102d;
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 18px;
+            background: #fceaf1;
+            border-left: 5px solid #8e2348;
+            border-radius: 7px;
+            text-align: center;
+            color: #751b3d;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        @media(max-width: 600px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1> Wine Quality Prediction</h1>
+
+    <p class="subtitle">
+        Enter the wine chemical properties to predict its quality.
+    </p>
+
+    <form action="/predict" method="POST">
+
+        <div class="form-grid">
+
+            <div class="input-group">
+                <label>Fixed Acidity</label>
+                <input type="number" step="any" name="fixed_acidity" required>
+            </div>
+
+            <div class="input-group">
+                <label>Volatile Acidity</label>
+                <input type="number" step="any" name="volatile_acidity" required>
+            </div>
+
+            <div class="input-group">
+                <label>Citric Acid</label>
+                <input type="number" step="any" name="citric_acid" required>
+            </div>
+
+            <div class="input-group">
+                <label>Residual Sugar</label>
+                <input type="number" step="any" name="residual_sugar" required>
+            </div>
+
+            <div class="input-group">
+                <label>Chlorides</label>
+                <input type="number" step="any" name="chlorides" required>
+            </div>
+
+            <div class="input-group">
+                <label>Free Sulfur Dioxide</label>
+                <input type="number" step="any" name="free_sulfur_dioxide" required>
+            </div>
+
+            <div class="input-group">
+                <label>Total Sulfur Dioxide</label>
+                <input type="number" step="any" name="total_sulfur_dioxide" required>
+            </div>
+
+            <div class="input-group">
+                <label>Density</label>
+                <input type="number" step="any" name="density" required>
+            </div>
+
+            <div class="input-group">
+                <label>pH</label>
+                <input type="number" step="any" name="pH" required>
+            </div>
+
+            <div class="input-group">
+                <label>Sulphates</label>
+                <input type="number" step="any" name="sulphates" required>
+            </div>
+
+            <div class="input-group">
+                <label>Alcohol</label>
+                <input type="number" step="any" name="alcohol" required>
+            </div>
+
+        </div>
+
+        <button type="submit">Predict Wine Quality</button>
+
+    </form>
+
+    {% if prediction is defined %}
+    <div class="result">
+        Predicted Wine Quality: {{ prediction }}
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
