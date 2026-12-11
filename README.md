@@ -1,7 +1,7 @@
-# Classification-Using-Wine_QualityDataset
-# 🍷 Wine Quality Prediction Using K-Nearest Neighbors (KNN) Classification
 
-## 📌 Project Overview
+#  Wine Quality Prediction Using K-Nearest Neighbors (KNN) Classification
+
+##  Project Overview
 
 Wine Quality Prediction is a Machine Learning project that predicts the quality of wine based on different physicochemical properties.
 
@@ -9,7 +9,7 @@ This project uses **K-Nearest Neighbors (KNN) Classification**, a supervised Mac
 
 The model is developed using Python and Scikit-learn and integrated with a web application using Flask, HTML, and CSS.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Predict wine quality based on physicochemical properties.
 - Load and process the Wine Quality dataset.
@@ -21,7 +21,7 @@ The model is developed using Python and Scikit-learn and integrated with a web a
 - Save the trained model using Pickle.
 - Integrate the trained model with a Flask web application.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -36,7 +36,7 @@ The model is developed using Python and Scikit-learn and integrated with a web a
 | HTML | Frontend structure |
 | CSS | Frontend styling |
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Wine-Quality-Prediction/
@@ -99,7 +99,7 @@ The project uses a wine quality dataset named `WineQT.csv`.
 | alcohol | Alcohol percentage |
 | quality | Wine quality score |
 
-## 📌 Independent and Dependent Variables
+##  Independent and Dependent Variables
 
 ### 1. Independent Variables (X)
 
@@ -180,7 +180,7 @@ self.df = self.df.drop(['Id'], axis=1)
 - `axis=1` indicates that a column is being removed.
 - The remaining columns are used for model development.
 
-### 📌 4. Selecting Independent and Dependent Variables
+###  4. Selecting Independent and Dependent Variables
 
 The dataset is divided into input features and the target variable.
 
@@ -192,7 +192,7 @@ self.y = self.df.iloc[:, -1]
 - Independent variables contain the physicochemical properties of wine.
 - Dependent variable contains the wine quality score.
 
-### 📚 5. Splitting Training and Testing Data
+###  5. Splitting Training and Testing Data
 
 The dataset is divided into training and testing datasets using Scikit-learn's `train_test_split()`.
 
@@ -213,7 +213,7 @@ self.X_train, self.X_test, self.y_train, self.y_test = train_test_split(
 
 The training dataset is used to train the model, while the testing dataset is used to evaluate its performance on unseen data.
 
-## 🤖 6. Machine Learning Algorithm
+##  6. Machine Learning Algorithm
 
 ### K-Nearest Neighbors (KNN) Classification
 
@@ -237,7 +237,7 @@ In this project:
 4. Consider the quality classes of the nearest neighbors.
 5. Assign the majority class as the predicted wine quality.
 
-## 🏋️ 7. Model Training
+##  7. Model Training
 
 The KNN classification model is created and trained using the training dataset.
 
@@ -289,7 +289,7 @@ print(classification_report(self.y_test, self.test_predictions))
 
 The testing performance helps to understand how well the trained model predicts wine quality for unseen data.
 
-## 📈 9. Model Evaluation
+##  9. Model Evaluation
 
 The model performance is evaluated using the following classification metrics:
 
@@ -361,7 +361,7 @@ The input values represent the 11 physicochemical properties of wine.
 
 The model predicts the corresponding wine quality score.
 
-## 💾 11. Saving the Trained Model
+## 11. Saving the Trained Model
 
 After training and evaluation, the trained KNN classification model is saved using Pickle.
 
@@ -385,7 +385,7 @@ with open("Model.pkl", "rb") as p:
 
 This allows the Flask application to use the trained model without training it again every time.
 
-## 🌐 12. Flask Web Application
+## 12. Flask Web Application
 
 The trained Machine Learning model is integrated with Flask to create a wine quality prediction web application.
 
@@ -440,7 +440,7 @@ def predict():
 5. The model predicts the wine quality.
 6. The predicted quality score is passed back to the HTML page.
 
-## 🔄 Complete Project Workflow
+##  Complete Project Workflow
 
 ```text
                Dataset (WineQT.csv)
@@ -488,7 +488,7 @@ def predict():
              Display Predicted Quality
 ```
 
-## 🚀 How to Run the Project
+##  How to Run the Project
 
 ### Step 1: Clone the Repository
 
@@ -545,7 +545,7 @@ http://127.0.0.1:5000/
 
 Enter the wine characteristics and submit the form to get the predicted wine quality.
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Apply feature scaling to improve KNN performance.
 - Find the optimal K value using cross-validation.
@@ -555,7 +555,7 @@ Enter the wine characteristics and submit the form to get the predicted wine qua
 - Improve the web application interface.
 - Deploy the application on a cloud platform.
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 Through this project, the following concepts were implemented:
 
@@ -574,7 +574,7 @@ Through this project, the following concepts were implemented:
 - Flask web application development
 - Machine Learning model integration
 
-## 👩‍💻 Author
+##  Author
 
 **P. Sai Kavya Sri**
 
